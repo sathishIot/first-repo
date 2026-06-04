@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f5f6fa;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #ff4757;
+  color: white;
+}
+
+nav button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden { display: none; }
+
+#menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card button {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+}
+
+#orderBox {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.step {
+  padding: 10px;
+  margin: 10px 0;
+  border-left: 5px solid #ccc;
+}
+
+.active {
+  border-left: 5px solid #2ed573;
+  background: #f1fff3;
+}

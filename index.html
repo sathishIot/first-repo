@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FoodieHub Ultra 🍽️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>FoodieHub Ultra 🍔</h2>
+  <nav>
+    <button onclick="goHome()">Home</button>
+    <button onclick="goCart()">Cart</button>
+    <button onclick="goTrack()">Track Order</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="homePage">
+    <h1>Order Fresh Food Anytime</h1>
+    <div id="menu"></div>
+  </section>
+
+  <!-- CART -->
+  <section id="cartPage" class="hidden">
+    <h2>Your Cart 🛒</h2>
+    <div id="cartItems"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="placeOrder()">Place Order</button>
+  </section>
+
+  <!-- TRACKING -->
+  <section id="trackPage" class="hidden">
+    <h2>Live Order Tracking 🚚</h2>
+    <div id="orderBox"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
